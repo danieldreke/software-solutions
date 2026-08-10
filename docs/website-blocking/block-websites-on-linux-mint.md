@@ -1,4 +1,3 @@
-
 https://github.com/danieldreke/website-blocker-linux
 
 ![Screenshots](https://github.com/danieldreke/website-blocker-linux/raw/main/screenshot.png)
