@@ -1,3 +1,4 @@
+## Website Blocker for Linux
 
 https://github.com/danieldreke/website-blocker-linux
 
